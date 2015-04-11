@@ -1,1 +1,1 @@
-Welcome to the minatork02 wiki!
+Gigi log here.
